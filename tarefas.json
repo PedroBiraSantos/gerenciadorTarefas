@@ -1,0 +1,17 @@
+[
+    {
+        "nome": "Estudar python",
+        "status": "Pendente",
+        "data": "10/10/2010"
+    },
+    {
+        "nome": "Lavar o carro",
+        "status": "Pendente",
+        "data": "20/03/2028"
+    },
+    {
+        "nome": "Comer",
+        "status": "Concluída",
+        "data": "15/12/2001"
+    }
+]
