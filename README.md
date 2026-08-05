@@ -1,3 +1,19 @@
+Skills Developed
+
+This project was developed with the goal of demonstrating Python programming fundamentals and the creation of a functional data management application.
+
+During the development process, the following concepts were applied:
+
+Data structures: use of lists and dictionaries to organize and manipulate task information;
+Flow control: creation of interactive menus using conditional statements and loops;
+Functions: organization of code into reusable blocks to improve readability and maintainability;
+Error handling: validation of user inputs and prevention of execution failures;
+File manipulation: implementation of data persistence using JSON files;
+Data organization: creation of a structure capable of efficiently storing, retrieving, and displaying information;
+Version control: use of Git and GitHub for version management and project organization.
+
+This project served as a practical application of Python fundamentals, simulating the development of a small application with data storage and user interaction.
+
 # gerenciadorTarefas
 
 ## Competências desenvolvidas
