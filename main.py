@@ -8,13 +8,15 @@ def mostrar_menu():
 2 - Ver tarefas
 3 - Apagar tarefa
 4 - Marcar tarefa como concluída
-7 - Sair
+5 - Sair
 """)
 
+#Function to save the tasks to a JSON file
 def salvar_tarefas(tarefas):
     with open("tarefas.json", "w", encoding="utf-8") as arquivo:
         json.dump(tarefas, arquivo, indent=4, ensure_ascii=False)
 
+#Function to load the tasks from a JSON file
 def carregar_tarefas():
     try:
         with open("tarefas.json", "r", encoding="utf-8") as arquivo:
@@ -27,10 +29,12 @@ tarefas = carregar_tarefas()
 
 rodando = True
 
+#Main loop of the program
 while rodando:
     mostrar_menu()
     opcao = int(input("Escolha uma opcao: "))
 
+#Option to create a task
     if opcao == 1:
         nome = input("Digite o nome da tarefa: ")
 
@@ -71,16 +75,19 @@ while rodando:
 
         salvar_tarefas(tarefas)
 
+#Option to view tasks
     elif opcao == 2:
         for tarefa in tarefas:
             print(f"Nome: {tarefa['nome']}, Status: {tarefa['status']}, Data: {tarefa['data']}")
 
+#Option to delete a task
     elif opcao == 3:
         nome_tarefa = input("Digite o nome da tarefa que deseja apagar: ")
         tarefas = [tarefa for tarefa in tarefas if tarefa['nome'] != nome_tarefa]
         salvar_tarefas(tarefas)
         print(f"Tarefa '{nome_tarefa}' apagada com sucesso.")
 
+#Option to mark a task as completed
     elif opcao == 4:
         nome_tarefa = input("Digite o nome da tarefa que deseja marcar como concluída: ")
         for tarefa in tarefas:
@@ -92,6 +99,6 @@ while rodando:
         else:
             print(f"Tarefa '{nome_tarefa}' não encontrada.")
 
-    elif opcao == 7:
+    elif opcao == 5:
         rodando = False
         print("Programa encerrado")
