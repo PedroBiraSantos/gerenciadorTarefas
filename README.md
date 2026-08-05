@@ -1,4 +1,6 @@
-Skills Developed
+#TaskManager
+
+##Skills Developed
 
 This project was developed with the goal of demonstrating Python programming fundamentals and the creation of a functional data management application.
 
